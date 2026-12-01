@@ -126,7 +126,7 @@ function dispatchers.do_cycle_workspaces(value, no_wrap)
 		if monitor.id == current_monitor.id then
 			hl.dispatch(hl.dsp.focus({ workspace = target }))
 		else
-			monitor:set_workspace({ workspace = target })
+			monitor:set_workspace(target)
 		end
 
 		::continue::
